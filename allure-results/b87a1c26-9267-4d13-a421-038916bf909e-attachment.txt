@@ -1,0 +1,7 @@
+Error logging out customer: Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Logout', exact: true }) resolved to 2 elements:
+    1) <a class="dropdown-item" href="http://localhost/opencart/index.php?route=account/logout&language=en-gb">Logout</a> aka locator('#top').getByRole('link', { name: 'Logout' })
+    2) <a class="list-group-item" href="http://localhost/opencart/index.php?route=account/logout&language=en-gb">Logout</a> aka locator('#column-right').getByRole('link', { name: 'Logout' })
+
+Call log:
+  - waiting for getByRole('link', { name: 'Logout', exact: true })
+
